@@ -5,7 +5,7 @@
 
 ---
 
-## 🌌 Overview
+## Overview
 
 **OMEGA-X** is an AI-powered, autonomous fraud intelligence platform designed to identify, analyze, simulate, and forecast the threat profiles of fraudulent Android applications (APKs) targeting digital banking infrastructure. 
 
@@ -20,7 +20,7 @@ By fusing static extraction, instrumented sandboxing, Neo4j graph schemas, Qdran
 
 ---
 
-## 📐 System Architecture & Data Flow
+## System Architecture & Data Flow
 
 OMEGA-X operates as a decoupled, multi-layered system designed for scalability, zero-trust isolation, and explainable AI insights.
 
@@ -67,7 +67,7 @@ graph TD
 
 ---
 
-## ⚡ Core Engines & Innovations
+## Core Engines & Innovations
 
 ### 1. Fraud Intent Intelligence Engine
 Instead of basic malware classifications, OMEGA-X identifies high-level adversary objectives. It classifies malicious APK actions into distinct threat intents:
@@ -108,7 +108,7 @@ $$\text{Risk Score} = \text{Severity} \times \text{Attack Probability} \times \t
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 ### Backend
 *   **Framework:** FastAPI (Python 3.12)
@@ -126,7 +126,7 @@ $$\text{Risk Score} = \text{Severity} \times \text{Attack Probability} \times \t
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 *   **OS:** macOS / Linux / Windows
@@ -190,7 +190,7 @@ docker-compose up -d mongodb neo4j qdrant redis
 
 ---
 
-## 🧪 Integration & Pipeline Testing
+## Integration & Pipeline Testing
 
 An end-to-end integration test script is available in the backend folder to verify the entire upload, parse, graph building, simulator, and AI generation pipeline.
 
@@ -211,7 +211,7 @@ This script will:
 
 ---
 
-## 🌐 API Overview
+## API Overview
 
 | Method | Endpoint | Description |
 | :--- | :--- | :--- |
@@ -227,7 +227,7 @@ This script will:
 
 ---
 
-## 🗺️ Product Roadmap
+## Product Roadmap
 
 - **Phase 1 (Hackathon MVP - Current):** Static & dynamic ingestion, Neo4j attack path extraction, Vector manifold similarity search, Fraud DNA generation, heuristic fallback multi-agent system, Next.js interactive client dashboard.
 - **Phase 2 (Dynamic Sandbox Scaling):** Distributed dynamic emulation nodes using Kubernetes operators.
@@ -236,5 +236,3 @@ This script will:
 
 ---
 
-## 📜 License
-Proprietary - Bank of India Hackathon 2026. All rights reserved.
